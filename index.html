@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Enroll Now !</title>
+
+    <!--CSS-->
+    <link rel="stylesheet" href="style.css">
+    <!--BOOTSCRAP-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+</head>
+<body>
+       <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="javascript:void(0)"><img src="OBMC LOGO 2024-Circle.png
+            " width="50px"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="enroll.html">Enroll</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact Us</a>
+              </li>
+            </ul>
+            <form class="d-flex">
+              <input class="form-control me-2" type="text" placeholder="Search">
+              <button class="btn btn-danger" type="button">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+   <br>
+<!--STUDENT ENROLLMENT-->
+    <div class="form-container">
+    <h1>OBMC Student Enrollment Form</h1>
+    <p class="subtitle">Fill out the form below to enroll for the upcoming school year.</p>
+<form>
+    <div class="section-title">Student Information</div>
+    <div class="row">
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
+    
+      </div>
+    <div class="row">
+      <input type="date" required>
+      <select required>
+          <option value="">Gender</option>
+          <option>Male</option>
+          <option>Female</option>
+      </select>
+      <select required>
+          <option value="">Grade Level</option>
+          <option>Grade 7</option>
+          <option>Grade 8</option>
+          <option>Grade 9</option>
+          <option>Grade 10</option>
+      </select>
+    </div>
+    <div class="section-title">Contact Details</div>
+    <input type="email" placeholder="Email Address" required>
+    <input type="tel" placeholder="Contact Number" required>
+
+    <div class="section-title">Other Information</div>
+    <div class="radio-group">
+      <label><input type="radio" name="mode" required>Online</label><br>
+      <label><input type="radio" name="mode">Face-to-Face</label>
+    </div>
+
+    <div class="checkbox">
+      <label>
+        <input type="checkbox" required>
+        I confirm that the information provided is true and complete.
+      </label>
+    </div>
+
+    <button type="submit">Submit Enrollment</button>
+  </form>
+
+  <footer>
+    © 2025 Student Enrollment System
+  </footer>
+</div>
+</body>
+</html>
